@@ -1,0 +1,5 @@
+arith - math calculation
+comparision -  compare values
+logical -  assign values
+identity - obejct memry location
+membership - value exist in sequence

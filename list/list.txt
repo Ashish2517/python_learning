@@ -1,0 +1,5 @@
+- ordered 
+- mutable (can change)
+- dynamic (can change the size)
+- heterozeneous (can store different type of datatypes)
+

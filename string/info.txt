@@ -1,0 +1,12 @@
+string and characters
+
+
+" everything written in between is a string"
+
+
+------------------
+characteristics
+
+1. immutable
+2.indexed
+3.iterable

@@ -1,0 +1,13 @@
+top to bottom 
+- condition - float run, other not run
+
+control statements
+conditional statements - if, elif, else
+loop - for , while , else suite
+nested
+infinite loop
+pass
+continue
+break
+assert
+return
